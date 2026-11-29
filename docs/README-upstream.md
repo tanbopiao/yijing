@@ -1,0 +1,21 @@
+# 译镜 Yijing
+
+> Pot：跨平台划词翻译与 OCR 工具，划词翻译、截图 OCR、TTS、热词一体，开源翻译工具的高星代表作。
+
+本仓是 [pot-app/pot-desktop](https://github.com/pot-app/pot-desktop) 的社区保存性分叉（community preservation fork），定位为**老仓兼容维护**：底层更新、不重写、接口冻结，保上游分支可落。
+
+## 这是什么
+
+- **原版完整保留**：原项目代码与历史原样保存，原版 README 见 [`docs/README-upstream*`](./docs/)。
+- **许可原样保留**：GPL-3.0，见 [LICENSE](./LICENSE) 与 [NOTICE](./NOTICE)。
+- **致谢**：原项目作者与贡献者名单见 [ACKNOWLEDGMENTS.md](./ACKNOWLEDGMENTS.md)。
+- 上游仓库已归档（archived）。本仓为社区保存性分叉，不做上游邀约。
+
+## 为什么保存它
+
+划词翻译在传统软件与 AI 系统转换过程中具有高价值：作为架构标本、兼容性基座与训练场素材持续可用。上游若复活，本仓按既定承诺体面归还并指向继任。
+
+## 上游
+
+- 原项目：https://github.com/pot-app/pot-desktop
+- 本分叉仅做保存与兼容维护，欢迎在上游继续参与贡献。
